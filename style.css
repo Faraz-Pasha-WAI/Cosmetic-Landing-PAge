@@ -1,0 +1,399 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    padding-top: 76px; 
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+}
+
+
+.navbar {
+    padding: 15px 0;
+    transition: all 0.3s ease;
+}
+
+.logo-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #e83e8c;
+    letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link {
+    color: #555;
+    font-weight: 500;
+    margin: 0 8px;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #e83e8c;
+}
+
+.nav-icon {
+    color: #555;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.nav-icon:hover {
+    color: #e83e8c;
+}
+
+.hero-section {
+    margin-bottom: 40px;
+    width: 100%;
+}
+
+
+#heroCarousel {
+    width: 100%;
+}
+
+.carousel-image {
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+}
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 5px;
+    bottom: 50px;
+    max-width: 600px;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+}
+
+.carousel-caption h2 {
+    color: #fff;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.carousel-caption p {
+    color: #f8f9fa;
+    font-size: 1.2rem;
+}
+
+/* *************************** titles */
+.section-title h2 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #777;
+    font-size: 1.1rem;
+}
+.carousel-inner {
+    border-radius: 0;
+}
+
+/************************************ cards */
+.product-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-image-container {
+    position: relative;
+    overflow: hidden;
+    height: 250px;
+}
+
+.product-image-container .main-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.5s ease;
+}
+
+.product-image-container .hover-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.product-card:hover .main-img {
+    opacity: 0;
+}
+
+.product-card:hover .hover-img {
+    opacity: 1;
+}
+
+.product-icons {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.product-card:hover .product-icons {
+    opacity: 1;
+}
+
+.icon-btn {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    color: #333;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.icon-btn:hover {
+    background-color: #e83e8c;
+    color: white;
+    transform: scale(1.1);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.product-rating {
+    color: #ffc107;
+    font-size: 14px;
+}
+
+.price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #e83e8c;
+    margin-bottom: 0;
+}
+
+/********************************************** longestCards */
+.big-card {
+    border-radius: 10px;
+    overflow: hidden;
+    height: 400px;
+    position: relative;
+}
+
+.big-card-image-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.big-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.5s ease;
+}
+
+.big-card-img.hover-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+
+.big-card:hover .main-img {
+    opacity: 0;
+}
+
+.big-card:hover .hover-img {
+    opacity: 1;
+}
+
+.big-card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.big-card:hover .big-card-overlay {
+    opacity: 1;
+}
+
+.order-btn {
+    padding: 12px 30px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    background-color: white;
+    color: #e83e8c;
+    border: 2px solid white;
+    transition: all 0.3s ease;
+}
+
+.order-btn:hover {
+    background-color: transparent;
+    color: white;
+}
+
+/************************************************ Footer of web*/
+.footer-section {
+    background-color: #f8f9fa;
+    color: #555;
+}
+
+.footer-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #e83e8c;
+}
+
+.footer-text {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #e83e8c;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #333;
+    transform: translateY(-5px);
+}
+
+.copyright-text {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 70px;
+    }
+    .carousel-image {
+        height: 400px;
+    }
+    
+    .carousel-caption {
+        bottom: 30px;
+        padding: 15px;
+    }
+    
+    .carousel-caption h2 {
+        font-size: 1.8rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+    .section-title h2 {
+        font-size: 2rem;
+    }
+    
+    .big-card {
+        height: 300px;
+    }
+    
+    .product-image-container {
+        height: 200px;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel-image {
+        height: 300px;
+    }
+    
+    .carousel-caption {
+        bottom: 20px;
+        padding: 10px;
+    }
+    
+    .carousel-caption h2 {
+        font-size: 1.5rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+    
+    .big-card {
+        height: 250px;
+    }
+}
